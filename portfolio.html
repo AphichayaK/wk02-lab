@@ -12,25 +12,76 @@
       <nav>
         <ul>
           <li><a href="#home">หน้าแรก</a></li>
-          <li><a href="#articles">บทความ</a></li>
-          <li><a href="#about">เกี่ยวกับเรา</a></li>
+          <li><a href="#about">เกี่ยวกับฉัน</a></li>
           <li><a href="#contact">ติดต่อ</a></li>
         </ul>
       </nav>
     </header>
     <!-- TODO: สร้าง main ที่มี -->
     <!-- 1. About section -->
-
     <!-- - หัวข้อ -->
     <!-- - รูปภาพตัวเอง <img> -->
     <!-- - ข้อมูลประกอบ -->
-
+    <main>
+      <section id="articles">
+        <article>
+          <h2>ประวัติส่วนตัว</h2>
+          <img src="https://reg.buu.ac.th/registrar/getstudentimage.asp?id=67160046" alt="Trulli" style="width:10%">
+      
+          <p><strong>ชื่อ-นาสกุล: </strong>นางสาวอภิชญา กันประดับ</p>
+          <p><strong>อายุ: </strong>19ปี</p>
+          <p><strong>สถาบัน: </strong>มหาวิทยาลัยบูรพา</p>
+          </article>
+      </section>
+    </main>
     <!-- 2. Portfolio section -->
     <!-- - List of projects ใช้ <figure> และ <figcaption> -->
-
+      <section>
+        <figure>
+          <img 
+          src="https://www.ana.co.jp/japan-travel-planner/recommendation/itinerary25/img/spot1-1.jpg" alt="Hiroshima" 
+          style="width: 100%; max-width: 300px">
+          <figcaption>Hiroshima, Japan.</figcaption>
+        </figure>
+        <figure>
+          <img 
+          src="https://www.hashcorner.com/wp-content/uploads/2019/12/Bangsaen_Beach_08.jpg" alt="Bangsaen" 
+          style="width: 100%; max-width: 300px">
+  <figcaption>ฺBangsaen, Thailand.</figcaption>
+          <figcaption>Porject2: ร่วมใชเงานแอปพลิเคชันเป๋าตุง</figcaption>
+        </figure>
+      </section>
     <!-- 3. Contact section -->
     <!-- - Contact form -->
+    <section>
+      <form action="/portfolio" method="POST">
+        <fieldset>
+          <h1>ติดต่อเรา | contact</h1>
+          <p>สามารถแสดงความคิดเห็นเพิ่มเติม</p>
+          <label for="contact-from-name">ชื่อ:</label>
+          <br>
+          <input type="text" id="contact-from-name" name="name">
+          <br>
 
+          <label for="contact-from-email">email:</label>
+          <br>
+          <input type="email" id="contact-from-email" name="email" required>
+          <br>
+
+          <label for="message">ข้อความ:</label>
+          <br>
+          <textarea name="message" id="message" required></textarea>
+          <br>
+
+          <button type="submit">ส่งข้อความ</button>
+          <button type="reset">ยกเลิก</button>
+
+        </fieldset>
+      </form>
+     </section>
     <!-- TODO: สร้าง footer -->
+    <footer>
+      <p>&copy; 2025 Aphichaya Kanpradub.</p>
+    </footer>
   </body>
 </html>
